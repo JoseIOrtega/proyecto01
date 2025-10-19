@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <main>
+            <div id="main-seccion2">
+                <div id="seccion2-preparacion">
+                    <h2 id="h2-preparacion">Preparaciones Nutritivas</h2>
+                    <h3 id="h3-preparacion">Alimentación</h3>
+                    <img src="preparacion.jpg" alt="preprarando alimentos" id="img-preparacion">
+                    <p id="p-preparacion"> <span id="span-preparacion">La preparación de alimentos</span> es una habilidad fundamental que combina conocimientos técnicos, creatividad y conciencia sobre la salud y la higiene. Aprender a preparar alimentos no solo permite crear platos deliciosos, sino también garantizar una nutrición adecuada y segura para quienes los consumen. Desde la selección de ingredientes frescos hasta la aplicación de técnicas culinarias básicas, este proceso es clave</p>
+                </div>
+                <div id="seccion2-recetas">
+                    <h2 id="h2-recetas">Recetas</h2>
+                    <div id="receta1">
+                        <img src="receta1.jpg" alt="plato 1" id="img-receta1">
+                        <div id="text-receta1">
+                            <h3 id="h3-receta1">Arroz árabe</h3>
+                            <p id="p-receta1">En una olla, calienta el aceite a fuego medio. Añade los fideos y fríelos hasta que estén doraditos</p>
+                        </div>
+                    </div>
+                    <div id="receta2">
+                        <img src="receta2.jpg" alt="plato 2" id="img-receta2">
+                        <div id="text-receta2">
+                            <h3 id="h3-receta2">Arroz de rollito</h3>
+                            <p id="p-receta2">Agrega el agua y la sal. Cocina tapado a fuego bajo por 15-20 minutos hasta que el arroz esté listo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="main-seccion3">
+                <div id="seccion3-fecha">
+                    <h2 id="h2-fechas">Comidas para Cada Ocasión</h2>
+                    <h3 id="h3-fechas">Calendario Gastronómico</h3>
+                    <div id="seccion3-tabla">
+                        <table id="table-fechas">
+                            <tr>
+                                <th></th>
+                                <th>SEMANA 1</th>
+                                <th>SEMANA 2</th>
+                                <th>SEMANA 3</th>
+                                <th>SEMANA 4</th>
+                            </tr>
+                            <tr>
+                                <td id="td-encabezado">Entradas</td>
+                                <td id="td-fila1">Ensalada</td>
+                                <td id="td-fila1">Sopa</td>
+                                <td id="td-fila1">Empanadas</td>
+                                <td id="td-fila1">Ceviche</td>
+                            </tr>
+                            <tr>
+                                <td id="td-encabezado">Platos</td>
+                                <td id="td-fila2">Arroz</td>
+                                <td id="td-fila2">Bandejas</td>
+                                <td id="td-fila2">Pasta</td>
+                                <td id="td-fila2">Lasaña</td>
+                            </tr>
+                            <tr>
+                                <td id="td-encabezado">Acompañamiento</td>
+                                <td id="td-fila1">Papas</td>
+                                <td id="td-fila1">Arroz</td>
+                                <td id="td-fila1">Arepas</td>
+                                <td id="td-fila1">Pan</td>
+                            </tr>
+                            <tr>
+                                <td id="td-encabezado">Postre</td>
+                                <td id="td-fila2">leche</td>
+                                <td id="td-fila2">Flan</td>
+                                <td id="td-fila2">leche</td>
+                                <td id="td-fila2">Pastel</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <h4 id="h4-redes-sociales">Redes sociales</h4>
+                    <div id="seccion3-iconos">
+                        <a href="https://www.instagram.com" class="a-secccion3"><img src="icono-instagram.png" alt="icono de instagram" id="img-icono-instagram"></a>
+                        <a href="https://www.youtube.com" class="a-secccion3"><img src="icono-youtube.png" alt="icono de youtube" id="img-icono-instagram"></a>
+                        <a href="https://www.facebook.com" class="a-secccion3"><img src="icono-facebook.png" alt="icono de facebook" id="img-icono-instagram"></a>
+                        <a href="https://www.whatsapp.com" class="a-secccion3"><img src="icono-whatsaap.png" alt="icono de whatsapp" id="img-icono-instagram"></a>
+                    </div>
+                </div>
+                <div id="seccion3-mapa-formulario">
+                    <div id="seccion3-mapa">
+                        <img src="./mapa.png" alt="mapa de la ciudad" id="img-seccion3-mapa">
+                    </div>
+                    <div id="seccion3-formulario">
+                        <h2 id="h2-titulo-formulario">Registro</h2>
+                        <p id="p-formulario">Completa el siguiente formulario y forma parte de nuestra comunidad amante de la buena cocina..</p>
+                        <form id="form-formulario">
+                            <label for="nombre" id="label-nombre" >Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" class="input-form">
+                            <label for="apellido" id="label-apellido" >Apellido:</label>
+                            <input type="text" id="apellido" name="apellido" class="input-form">
+                            <label for="correo" id="label-correo" >Correo:</label>
+                            <input type="email" id="correo" name="correo" class="input-form">
+                            <label for="comentario" id="label-comentario" >Comentario:</label>
+                            <textarea id="comentario" name="comentario" class="input-form" cols="4" rows="3"></textarea>
+                            <div id="form-div-boton">
+                                <input type="submit" value="Enviar" class="form-boton">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+</body>
+</html>

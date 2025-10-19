@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: auto;
+    width: 90%;
+}
+#main-seccion2{
+    background: rgb(222, 237, 214);
+    display: flex;
+    padding: 3%;
+}
+#seccion2-preparacion{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    padding-right: 25px;
+}
+#h2-preparacion{
+    margin: 0px auto;
+    font-size: 40px;
+    color: black;
+}
+#h3-preparacion{
+    margin: 5px auto;
+    font-size: 30px;
+    color: rgb(159, 172, 155);
+}
+#img-preparacion{
+    height: 400px;
+    width: 100%;
+}
+#p-preparacion{
+    padding-top: 15px;
+    font-size: 20px;
+    text-align: justify;
+}
+#span-preparacion{
+    font-weight: bold;
+}
+#seccion2-recetas{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    padding-left: 25px;
+}
+#h2-recetas{
+    margin: 0px auto;
+    font-size: 40px;
+    color: rgb(159, 172, 155);
+}
+#receta1{
+    display: flex;
+    margin: 30px 0;
+}
+#img-receta1{
+    display: flex;
+    width: 220px;
+    height: 180px;
+}
+#text-receta1{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding-left: 5px;
+}
+#h3-receta1{
+    margin: 0px auto;
+    font-size: 30px;
+    padding-bottom: 5px;
+}
+#p-receta1{
+    padding: 5px;
+    text-align: justify;
+    font-size: 20px;
+}
+#receta2{
+    display: flex;
+    margin-top: 70px;
+}
+#img-receta2{
+    display: flex;
+    width: 220px;
+    height: 180px;
+}
+#text-receta2{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding-left: 5px;
+}
+#h3-receta2{
+    margin: 0px auto;
+    font-size: 30px;
+    padding-bottom: 5px;
+}
+#p-receta2{
+    padding: 5px;
+    text-align: justify;
+    font-size: 20px;
+}
+#main-seccion3{
+    background: rgb(218, 227, 244);
+    display: flex;
+    
+}
+#seccion3-fecha{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    padding-right: 25px;
+}
+#h2-fechas{
+    margin: 0px auto;
+    margin-top: 50px;
+    font-size: 40px;
+    color: black;
+}
+#h3-fechas{
+    margin: 20px auto;
+    font-size: 30px;
+    color: rgb(159, 172, 155);
+}
+#seccion3-tabla{
+    margin: 40px auto;
+}
+#table-fechas{
+    border: 3px solid white;
+    border-collapse: collapse;
+}
+th{
+    border: 3px solid white;
+    background: rgb(116, 171, 87);
+    text-align: center;
+    color: white;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    height: 50px;
+}
+td{
+    border: 3px solid white;
+    background: rgb(237, 244, 236);
+    text-align: center;
+    color: black;
+    padding: 10px 25px;
+    font-size: 15px;
+    height: 50px;
+}
+
+#td-fila2{
+    background: rgb(234, 239, 232);
+}
+#td-encabezado{
+    background: rgb(116, 171, 87);
+    color: white;
+    font-weight: bold;
+}
+#h4-redes-sociales{
+    margin: 20px 0;
+    font-size: 30px;
+    color: rgb(159, 172, 155);
+    padding-left: 20px;
+}
+#seccion3-iconos{
+    display: flex;
+    margin-bottom: 80px;
+    padding-left: 20px;
+}
+.a-secccion3{
+    margin-right: 20px;
+}
+#img-icono-instagram{
+    width: 60px;
+}
+#seccion3-mapa-formulario{
+    display: flex;
+    width: 40%;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+#seccion3-mapa{
+    display: flex;
+}
+#img-seccion3-mapa{
+    width: 700px;
+    height: 250px;
+    margin: 0;
+}
+#seccion3-formulario{
+    background: black;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+#h2-titulo-formulario{
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+}
+#p-formulario{
+    margin-top: 10px;
+    color: white;
+    text-align: justify;
+    font-size: 20px;
+}
+#form-formulario{
+    margin-top: 20px;
+    font-size: 20px;
+    color: white;
+}
+.input-form{
+    width: 100%;
+    padding: 5px 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+#form-div-boton{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px auto;
+}
+.form-boton{
+    background: rgb(233, 126, 48);
+    display: flex;
+    margin-top: 10px;
+    padding: 5px 25px;
+    font-size: 25px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: white;
+}
