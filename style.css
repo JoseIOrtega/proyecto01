@@ -235,3 +235,52 @@ td{
     border-radius: 5px;
     color: white;
 }
+#seccion4{
+    display: flex;
+    flex-direction: row;
+}
+.seccion4-contenedor1{
+    background: rgb(38, 38, 38);
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    width: 25%;
+    height: 300px;
+    padding-bottom: 100px;
+}
+#h2-seccion4{
+    display: flex;
+    margin: 0px auto;
+    margin-top: 80px;
+    color: white;
+    font-size: 25px;
+}
+#a-seccion4-enlaces{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    margin: 0px auto;
+    margin-top: 25px;
+}
+.a-seccion4{
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-top: 15px;
+}
+.seccion4-contenedor2{
+    background: rgb(64, 64, 64);
+}
+footer{
+    background: black;
+    display: flex;
+    flex-direction: column;
+}
+#p-footer{
+    display: flex;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    margin: auto;
+}
